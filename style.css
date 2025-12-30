@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* INSTRUCTION BOX */
+.instruction-container {
+    background: #fff;
+    width: 500px;
+    max-width: 90%;
+    margin: 120px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.instruction-container h2 {
+    margin-bottom: 15px;
+}
+
+.instruction-container ul {
+    padding-left: 20px;
+}
+
+.instruction-container li {
+    margin: 10px 0;
+}
+
+.instruction-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #27ae60;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.instruction-container button:hover {
+    background: #219150;
+}
+
+/* TIMER */
+#timer {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    background: #000;
+    color: #fff;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* QUIZ CONTAINER */
+.quiz-container {
+    background: #fff;
+    width: 450px;
+    max-width: 90%;
+    margin: 120px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.quiz-container h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+label {
+    cursor: pointer;
+}
+
+button#submit {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #3498db;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button#submit:hover {
+    background: #2980b9;
+}
+
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}

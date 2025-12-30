@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Quiz System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INSTRUCTION SCREEN -->
+<div class="instruction-container" id="instructionBox">
+    <h2>Online Quiz Instructions</h2>
+    <ul>
+        <li>Total number of questions: <b>50</b></li>
+        <li>Total time: <b>50 minutes</b></li>
+        <li>Each question has only <b>one correct answer</b></li>
+        <li>No negative marking</li>
+        <li>Once time is over, the test will be <b>auto submitted</b></li>
+        <li>Do not refresh the page during the test</li>
+    </ul>
+    <button id="startBtn">Start Test</button>
+</div>
+
+<!-- TIMER -->
+<div id="timer" style="display:none;">50:00</div>
+
+<!-- QUIZ CONTAINER -->
+<div class="quiz-container" id="quizBox" style="display:none;">
+    <h2 id="question"></h2>
+
+    <ul>
+        <li>
+            <input type="radio" name="answer" class="answer" id="a">
+            <label for="a" id="a_text"></label>
+        </li>
+        <li>
+            <input type="radio" name="answer" class="answer" id="b">
+            <label for="b" id="b_text"></label>
+        </li>
+        <li>
+            <input type="radio" name="answer" class="answer" id="c">
+            <label for="c" id="c_text"></label>
+        </li>
+        <li>
+            <input type="radio" name="answer" class="answer" id="d">
+            <label for="d" id="d_text"></label>
+        </li>
+    </ul>
+
+    <button id="submit">Submit</button>
+</div>
+
+<script src="script.js"></script>
+
+<footer class="footer">
+    © 2025 Online Quiz System | Designed by MOHAMMED AZARUDEEN.A
+</footer>
+
+</body>
+</html>
